@@ -1,4 +1,13 @@
 """
+Program: This program is a story-style game called Virus Detector. 
+The player is given a limited number of clues and lives and must use the clues to figure out 
+which computer virus has infected their fictional system. Each wrong guess costs the player one 
+life, and the game ends when they identify the virus or run out of lives. The clues cover both hardware and software symptoms. 
+No actual malware is included in the program. 
+
+Author: Cayleb Hurley
+Date: December 6th 2026
+
 Game logic. Works for any story in stories.py.
 Run with:  python main.py
 """
