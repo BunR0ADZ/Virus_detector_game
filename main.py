@@ -1,4 +1,5 @@
 """
+
 Program: This program is a story-style game called Virus Detector. 
 The player is given a limited number of clues and lives and must use the clues to figure out 
 which computer virus has infected their fictional system. Each wrong guess costs the player one 
@@ -218,3 +219,4 @@ def main_menu():
 # Only run the menu when this file is run directly (not when imported)
 if __name__ == "__main__":
     main_menu()
+
