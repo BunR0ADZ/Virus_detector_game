@@ -3,5 +3,5 @@ Virus Detector is a game where a user is given a set number of clues and a set a
 
 
 ## Videos
-- [Virus_Dective_Demo](https://youtu.be/kEeALrCrXXs)
-- [Code Walkthrough Not avalibe yet](TBD)
+- [Virus_Detective_Demo](https://youtu.be/kEeALrCrXXs)
+- [Virus Dectective Code Walkthrough](TBD)
