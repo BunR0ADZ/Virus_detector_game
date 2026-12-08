@@ -450,7 +450,7 @@ story3 = [
              'reach?'),  # hint
         ],
     ],
-    ('SCENARIO REVIEW: HOSPITAL BLACKOUT\n'
+    ('SCENARIO REVIEW: All Systems Down\n'
      '\n'
      'What happened: J.R., a terminated admin whose badge was never '
      'deactivated, walked into the hospital at night. He shut down power '
